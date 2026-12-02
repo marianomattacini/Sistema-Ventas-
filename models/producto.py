@@ -28,8 +28,7 @@ class Producto:
         """
         try:
             conn = get_sqlite_connection()
-            cursor = conn.cursor()
-
+            cursor = conn.cursor() 
             cursor.execute('''
                 INSERT OR REPLACE INTO productos (
                     codigo_barras, nombre, categoria_id, precio_venta, precio_costo,
@@ -60,7 +59,7 @@ class Producto:
         """
         try:
             conn = get_sqlite_connection()
-            cursor = conn.cursor()
+            cursor = conn.cursor() 
             cursor.execute('''
                 SELECT codigo_barras, nombre, categoria_id, precio_venta, precio_costo,
                        stock_actual, stock_minimo, tipo_garantia, estado
